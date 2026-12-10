@@ -42,6 +42,8 @@ Kumpulan sertifikasi yang saya peroleh dari **YugabyteDB University**.
 ## 👤 Tentang Saya
 
 **Nama:** Arsenius Kelvin Jemudin  
+**Nim:** 255410015
+**Kelas:** IF-1
 **Platform:** YugabyteDB University  
 **Tanggal:** 10 Desember 2026  
 **GitHub:** [@kelvinjkl47](https://github.com/kelvinjkl47)
